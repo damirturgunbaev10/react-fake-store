@@ -10,10 +10,10 @@ const Navbar = () => {
              <img src={logo} alt="navbar__logo" />
 
              <ul className='navbar__ul'>
-                <li className="navbar__li"><a href="#" className="navbar__link">Bosh sahifa</a></li>
-                <li className="navbar__li"><a href="#" className="navbar__link">Katalog</a></li>
-                <li className="navbar__li"><a href="#" className="navbar__link">Haqimizda</a></li>
-                <li className="navbar__li"><a href="#" className="navbar__link">Aloqa</a></li>
+                <li className="navbar__li">Bosh sahifa</li>
+                <li className="navbar__li">Katalog</li>
+                <li className="navbar__li">Haqimizda</li>
+                <li className="navbar__li">Aloqa</li>
              </ul>
 
 
