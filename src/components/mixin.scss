@@ -1,0 +1,16 @@
+%btn {
+  background: #00a3ff;
+  border-radius: 10px;
+  font-family: "Poppins";
+  font-style: normal;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  color: #ffffff;
+  border: none;
+  transition: all 0.3s ease-in-out;
+
+  &:hover {
+    background: #2600ff;
+ }
+}
